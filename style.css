@@ -1,5 +1,5 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
+  --main-color: #1E3A8A;   
   --bg-color: #fff8f0;
   --text-color: #222222;
 }
@@ -34,7 +34,13 @@ body {
 /* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
    ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
 .site-header {
-
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(images/ikopa.png);
+  background-size: cover;
+  background-position: center;
+  padding: 80px 16px;
+  text-align: center;
+  color: #ADFF2F;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 .container {
